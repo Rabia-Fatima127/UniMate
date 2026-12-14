@@ -1,0 +1,66 @@
+<resources>
+
+    <!-- App -->
+    <string name="app_name">UniMate</string>
+    <string name="app_title">UniMate</string>
+    <string name="app_logo_desc">UniMate Logo</string>
+
+    <!-- Login Screen -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="enter_email">Enter Email</string>
+    <string name="enter_password">Enter Password</string>
+
+    <!-- Register Screen -->
+    <string name="full_name">Full Name</string>
+    <string name="register">Register</string>
+
+    <!-- Forgot Password -->
+    <string name="reset_password">Reset Password</string>
+
+    <!-- Dashboard -->
+    <string name="menu">Menu</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="services">Services</string>
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close Navigation Drawer</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="more_options">More Options</string>
+    <string-array name="services_array">
+        <item>Class Timetable</item>
+        <item>Course Registration</item>
+        <item>Attendance Record</item>
+        <item>Exam Results</item>
+        <item>Library Services</item>
+        <item>Campus Transport</item>
+        <item>Student Profile</item>
+        <item>University Notices</item>
+    </string-array>
+
+    <!-- Context Menu -->
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+
+    <!-- Popup Menu -->
+    <string name="about">About</string>
+    <string name="help">Help</string>
+
+    <!-- Campus Services -->
+    <string name="library">Library</string>
+    <string name="timetable">Timetable</string>
+    <string name="attendance">Attendance</string>
+    <string name="results">Results</string>
+    <string name="transport">Transport</string>
+    <string name="cafeteria">Cafeteria</string>
+
+    <!-- Profile -->
+    <string name="student_name">Rabia Fatima</string>
+    <string name="student_email">rabia@gmail.com</string>
+
+
+
+</resources>
