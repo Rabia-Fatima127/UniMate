@@ -1,9 +1,14 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
-
-    <color name="link_blue">#0000FF</color>
-
+    <color name="link_blue">#397DB8</color>
+    <color name="unimate_primary">#17365D</color>
+    <color name="unimate_on_primary">#FFFFFF</color>
+    <color name="unimate_secondary">#79B9E5</color>
+    <color name="unimate_background">#F4F7FA</color>
+    <color name="unimate_surface">#FFFFFF</color>
+    <color name="unimate_surface_variant">#EAF1F7</color>
+    <color name="unimate_text">#172B43</color>
+    <color name="unimate_muted">#687B90</color>
+    <color name="unimate_outline">#D9E2EC</color>
 </resources>

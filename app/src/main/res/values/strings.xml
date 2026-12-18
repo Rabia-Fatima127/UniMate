@@ -1,11 +1,9 @@
 <resources>
-
-    <!-- App -->
+    <!--  App  -->
     <string name="app_name">UniMate</string>
     <string name="app_title">UniMate</string>
     <string name="app_logo_desc">UniMate Logo</string>
-
-    <!-- Login Screen -->
+    <!--  Login Screen  -->
     <string name="email">Email</string>
     <string name="password">Password</string>
     <string name="login">Login</string>
@@ -13,15 +11,21 @@
     <string name="forgot_password">Forgot Password?</string>
     <string name="enter_email">Enter Email</string>
     <string name="enter_password">Enter Password</string>
-
-    <!-- Register Screen -->
+    <!--  Register Screen  -->
     <string name="full_name">Full Name</string>
     <string name="register">Register</string>
-
-    <!-- Forgot Password -->
+    <string name="confirm_password">Confirm Password</string>
+    <!--  Forgot Password  -->
     <string name="reset_password">Reset Password</string>
-
-    <!-- Dashboard -->
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <!--  Dashboard  -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="student_default">Student Name</string>
+    <string name="campus_services">Campus Services</string>
+    <string name="toolbar_title">UniMate</string>
+    <string name="campus_notices">Campus Notices</string>
+    <string name="university_website">University Website</string>
     <string name="menu">Menu</string>
     <string name="dashboard">Dashboard</string>
     <string name="services">Services</string>
@@ -40,27 +44,20 @@
         <item>Student Profile</item>
         <item>University Notices</item>
     </string-array>
-
-    <!-- Context Menu -->
+    <!--  Context Menu  -->
     <string name="edit">Edit</string>
     <string name="delete">Delete</string>
-
-    <!-- Popup Menu -->
+    <!--  Popup Menu  -->
     <string name="about">About</string>
     <string name="help">Help</string>
-
-    <!-- Campus Services -->
+    <!--  Campus Services  -->
     <string name="library">Library</string>
     <string name="timetable">Timetable</string>
     <string name="attendance">Attendance</string>
     <string name="results">Results</string>
     <string name="transport">Transport</string>
     <string name="cafeteria">Cafeteria</string>
-
-    <!-- Profile -->
+    <!--  Profile  -->
     <string name="student_name">Rabia Fatima</string>
     <string name="student_email">rabia@gmail.com</string>
-
-
-
 </resources>

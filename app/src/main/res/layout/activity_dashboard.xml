@@ -11,45 +11,148 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="10dp">
+        android:padding="12dp">
 
-        <Button
+        <!-- Toolbar -->
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:title="@string/toolbar_title" />
+
+        <!-- Menu Button -->
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnMenu"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/menu"/>
+            android:text="@string/menu"
+            android:textColor="@color/unimate_text"
+            app:backgroundTint="@color/unimate_surface"
+            app:cornerRadius="14dp" />
+
+        <!-- Welcome Section -->
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/welcome_back"
+            android:textColor="@color/unimate_text"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvStudent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="16dp"
+            android:text="@string/student_default"
+            android:textColor="@color/unimate_text"
+            android:textSize="18sp" />
+
+        <!-- Dashboard Grid -->
 
         <GridLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:columnCount="2">
+            android:columnCount="2"
+            android:useDefaultMargins="true">
 
-            <Button
+            <!-- Profile -->
+
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnProfile"
-                android:layout_width="150dp"
-                android:layout_height="150dp"
-                android:text="@string/profile"/>
+                android:layout_width="0dp"
+                android:layout_height="104dp"
+                android:layout_columnWeight="1"
+                android:text="@string/profile"
+                android:textColor="@color/unimate_text"
+                android:textSize="14sp"
+                app:backgroundTint="@color/unimate_surface"
+                app:cornerRadius="18dp"
+                app:strokeColor="@color/unimate_outline"
+                app:strokeWidth="1dp" />
 
-            <Button
+            <!-- Notices -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNotices"
+                android:layout_width="0dp"
+                android:layout_height="104dp"
+                android:layout_columnWeight="1"
+                android:text="@string/campus_notices"
+                android:textColor="@color/unimate_text"
+                android:textSize="14sp"
+                app:backgroundTint="@color/unimate_surface_variant"
+                app:cornerRadius="18dp" />
+
+            <!-- Website -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnWebsite"
+                android:layout_width="0dp"
+                android:layout_height="104dp"
+                android:layout_columnWeight="1"
+                android:text="@string/university_website"
+                android:textColor="@color/unimate_text"
+                android:textSize="14sp"
+                app:backgroundTint="@color/unimate_surface_variant"
+                app:cornerRadius="18dp" />
+
+            <!-- More Options -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPopup"
+                android:layout_width="0dp"
+                android:layout_height="104dp"
+                android:layout_columnWeight="1"
+                android:text="@string/more_options"
+                android:textColor="@color/unimate_text"
+                android:textSize="14sp"
+                app:backgroundTint="@color/unimate_surface"
+                app:cornerRadius="18dp"
+                app:strokeColor="@color/unimate_outline"
+                app:strokeWidth="1dp" />
+
+            <!-- Logout -->
+
+            <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnLogout"
-                android:layout_width="150dp"
-                android:layout_height="150dp"
-                android:text="@string/logout"/>
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_columnSpan="2"
+                android:text="@string/logout"
+                android:textColor="@color/unimate_text"
+                app:backgroundTint="@color/unimate_surface_variant"
+                app:cornerRadius="14dp" />
+
         </GridLayout>
 
-        <Button
-            android:id="@+id/btnPopup"
-            android:layout_width="wrap_content"
+        <!-- Campus Services -->
+
+        <TextView
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/more_options"/>
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:text="@string/campus_services"
+            android:textColor="@color/unimate_text"
+            android:textSize="20sp"
+            android:textStyle="bold" />
 
         <ListView
             android:id="@+id/listViewCampus"
             android:layout_width="match_parent"
             android:layout_height="0dp"
-            android:layout_weight="1"/>
+            android:layout_weight="1" />
 
     </LinearLayout>
+
+    <!-- Navigation Drawer -->
 
     <com.google.android.material.navigation.NavigationView
         android:id="@+id/navigationView"

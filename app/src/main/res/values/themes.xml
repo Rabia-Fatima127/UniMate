@@ -1,9 +1,18 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.UniMate" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+    <style name="Theme.UniMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/unimate_primary</item>
+        <item name="colorOnPrimary">@color/unimate_on_primary</item>
+        <item name="colorSecondary">@color/unimate_secondary</item>
+        <item name="colorOnSecondary">@color/unimate_text</item>
+        <item name="colorSurface">@color/unimate_surface</item>
+        <item name="colorOnSurface">@color/unimate_text</item>
+        <item name="colorSurfaceVariant">@color/unimate_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/unimate_muted</item>
+        <item name="android:colorBackground">@color/unimate_background</item>
+        <item name="android:windowBackground">@color/unimate_background</item>
+        <item name="android:statusBarColor">@color/unimate_primary</item>
+        <item name="android:navigationBarColor">@color/unimate_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
     </style>
-
-    <style name="Theme.UniMate" parent="Base.Theme.UniMate" />
 </resources>
